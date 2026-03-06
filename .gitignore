@@ -1,0 +1,38 @@
+# ambiente virtual
+venv/
+.env/
+
+# cache do python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# arquivos de build
+build/
+dist/
+*.egg-info/
+
+# logs
+*.log
+
+# arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# arquivos de configuração sensíveis
+.env
+.env.*
+
+# banco de vetores (se usar depois)
+chroma/
+vector_db/
+
+# modelos locais grandes
+models/
+*.bin
+*.gguf
